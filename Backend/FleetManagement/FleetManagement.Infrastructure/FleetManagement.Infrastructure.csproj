@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\FleetManagement.Application\FleetManagement.Application.csproj" />
+    <ProjectReference Include="..\FleetManagement.Domain\FleetManagement.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

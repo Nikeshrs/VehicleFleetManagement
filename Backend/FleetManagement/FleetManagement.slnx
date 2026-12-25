@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="FleetManagement.Application/FleetManagement.Application.csproj" Id="a25a7879-dd0b-4c96-8c53-8cefd8e80c17" />
+  <Project Path="FleetManagement.Domain/FleetManagement.Domain.csproj" Id="c68feedc-4b37-4d67-bf4d-7c72d21bca6e" />
+  <Project Path="FleetManagement.Infrastructure/FleetManagement.Infrastructure.csproj" Id="ed7de3bf-5dcb-48ee-8653-d5f5cd1621ac" />
+  <Project Path="FleetManagement.WebApi/FleetManagement.WebApi.csproj" Id="09316dbf-51f8-4cef-a3ac-af69f37869ee" />
+</Solution>
